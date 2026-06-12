@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Krainy Wyobraźni – Animacje dla dzieci | Warszawa i okolice</title>
+    <meta name="description" content="Profesjonalne animacje dla dzieci w Warszawie. Urodziny, wesela, komunie, warsztaty kreatywne i eksperymenty. Zadbamy o uśmiech Twojego dziecka!" />
+    <meta name="keywords" content="animacje dla dzieci Warszawa, animator dla dzieci Mińsk Mazowiecki, urodziny dla dzieci Warszawa, animator na wesele mazowieckie, pokazy baniek XXL, eksperymenty dla dzieci, organizacja imprez dla dzieci, atrakcje dla dzieci Otwock, mobilny animator Warszawa, animator Piaseczno, animacje dla dzieci Wołomin, zabawy ruchowe dla dzieci, animator Legionowo, animacje na komunię, atrakcje dla dzieci Sulejówek, Krainy Wyobraźni animacje, animator Pruszków, animator Józefów, warsztaty dla dzieci mazowieckie, animator z dojazdem" />
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Krainy Wyobraźni – Magiczne Animacje dla Dzieci" />
+    <meta property="og:description" content="Tworzymy świat, w którym dziecięca wyobraźnia nie ma granic. Rezerwuj termin na wyjątkową imprezę!" />
+    <meta property="og:image" content="https://static.oferteo.pl/images/portfolio/6572900/256px_s/1723417388161-1723417387890_avatar.jpg" />
+
+    <link rel="icon" href="https://static.oferteo.pl/images/portfolio/6572900/256px_s/1723417388161-1723417387890_avatar.jpg" />
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              kw: {
+                bg: 'var(--kw-bg)',
+                'bg-dark': 'var(--kw-bg-dark)',
+                surface: 'var(--kw-surface)',
+                primary: 'var(--kw-primary)',
+                'primary-hover': 'var(--kw-primary-hover)',
+                text: 'var(--kw-text)',
+                muted: 'var(--kw-muted)',
+                border: 'var(--kw-border)',
+                'accent-yellow': 'var(--kw-accent-yellow)',
+                'accent-coral': 'var(--kw-accent-coral)',
+                'accent-turquoise': 'var(--kw-accent-turquoise)',
+                'accent-blue': 'var(--kw-accent-blue)',
+              }
+            },
+            fontFamily: {
+              sans: ['Nunito', 'sans-serif'],
+              heading: ['Poppins', 'sans-serif'],
+            },
+            borderRadius: {
+              'card': '24px',
+              'btn': '16px',
+            },
+            boxShadow: {
+              'soft': '0 4px 20px -2px rgba(75, 42, 122, 0.1)',
+            }
+          }
+        }
+      }
+    </script>
+
+    <style>
+      :root {
+        --kw-bg: #C9B4D8;
+        --kw-bg-dark: #B59ACB;
+        --kw-surface: #FBF8FD;
+        --kw-primary: #4B2A7A;
+        --kw-primary-hover: #5A3392;
+        --kw-text: #221B2E;
+        --kw-muted: #6D5A7A;
+        --kw-border: #E8DDF1;
+        --kw-accent-yellow: #F5D44A;
+        --kw-accent-coral: #F35B6A;
+        --kw-accent-turquoise: #55D3C7;
+        --kw-accent-blue: #4E78FF;
+      }
+
+      body {
+        background-color: var(--kw-bg);
+        color: var(--kw-text);
+        font-family: 'Nunito', sans-serif;
+        overflow-x: hidden;
+      }
+
+      h1, h2, h3, h4, h5, h6 {
+        font-family: 'Poppins', sans-serif;
+      }
+      
+      ::-webkit-scrollbar {
+        width: 10px;
+      }
+      ::-webkit-scrollbar-track {
+        background: var(--kw-bg); 
+      }
+      ::-webkit-scrollbar-thumb {
+        background: var(--kw-bg-dark); 
+        border-radius: 5px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: var(--kw-primary); 
+      }
+    </style>
+    <script type="importmap">
+    {
+      "imports": {
+        "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+        "react/": "https://esm.sh/react@^19.2.3/",
+        "react": "https://esm.sh/react@^19.2.3",
+        "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+        "react-router-dom": "https://esm.sh/react-router-dom@^7.11.0"
+      }
+    }
+    </script>
+  <link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+    <!-- Główny skrypt aplikacji -->
+    <script type="module" src="index.tsx"></script>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>

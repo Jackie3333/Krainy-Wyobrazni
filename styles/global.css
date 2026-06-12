@@ -1,0 +1,118 @@
+body {
+  background-color: var(--kw-bg);
+  color: var(--kw-text);
+  font-family: 'Nunito', sans-serif;
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Poppins', sans-serif;
+  color: var(--kw-primary);
+}
+
+/* Container */
+.container-custom {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 var(--space-md);
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  .container-custom {
+    padding: 0 var(--space-xl);
+  }
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  border-radius: var(--radius-btn);
+  padding: var(--space-md) var(--space-xl);
+  transition: all 0.2s ease;
+  cursor: pointer;
+  text-decoration: none;
+  border: none;
+}
+
+.btn-primary {
+  background-color: var(--kw-primary);
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: var(--kw-primary-hover);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-hover);
+}
+
+.btn-secondary {
+  background-color: transparent;
+  border: 2px solid var(--kw-primary);
+  color: var(--kw-primary);
+}
+
+.btn-secondary:hover {
+  background-color: rgba(75, 42, 122, 0.05);
+}
+
+/* Cards */
+.card {
+  background-color: var(--kw-surface);
+  border: 1px solid var(--kw-border);
+  border-radius: var(--radius-card);
+  padding: var(--space-lg);
+  box-shadow: var(--shadow-soft);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  box-shadow: var(--shadow-hover);
+}
+
+/* Accessibility */
+:focus-visible {
+  outline: 3px solid var(--kw-accent-turquoise);
+  outline-offset: 2px;
+}
+
+/* Utilities */
+.text-muted {
+  color: var(--kw-muted);
+}
+
+.section-spacing {
+  padding-bottom: var(--space-xxl);
+}
+
+/* Global Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 8px; /* Dodana wysokość dla paska poziomego (dla desktopów) */
+}
+::-webkit-scrollbar-track {
+  background: var(--kw-bg); 
+}
+::-webkit-scrollbar-thumb {
+  background: var(--kw-bg-dark); 
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--kw-primary); 
+}
+
+/* Hide scrollbar ONLY on mobile/tablet (touch devices - max width 1023px) */
+@media (max-width: 1023px) {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+  }
+}
